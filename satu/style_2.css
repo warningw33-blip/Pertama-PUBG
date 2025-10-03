@@ -1,0 +1,28 @@
+header nav {
+  font-size: 1.5rem;
+  border: 2px solid red;
+  display: grid;
+  grid-template-columns: repeat(3, max-content); /* 3 kolom sekecil isi */
+  gap:12px;
+  justify-content:center;
+  align-items:center;
+  justify-content: space-between;
+
+}
+
+nav a {
+    color: white;
+    display: grid;
+    place-items: center;
+
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  z-index: -1;
+}
